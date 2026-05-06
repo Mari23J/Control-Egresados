@@ -1,0 +1,97 @@
+body {
+  background-color: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+/* 🔵 COLORES INSTITUCIONALES */
+:root {
+  --azul: #0a1f44;
+  --naranja: #ff7a00;
+  --gris: #eef1f7;
+}
+
+/* 🔐 LOGIN */
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, var(--azul), #1c3d7a);
+}
+
+.login-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  width: 380px;
+  text-align: center;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  background: var(--naranja);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.input-custom {
+  background: var(--gris);
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.btn-login {
+  background: var(--azul);
+  color: white;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: var(--naranja);
+}
+
+/* 🧾 FORMULARIO */
+.form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border-top: 6px solid var(--naranja);
+}
+
+.section-title {
+  margin-top: 25px;
+  color: var(--azul);
+  border-left: 5px solid var(--naranja);
+  padding-left: 10px;
+  font-weight: bold;
+}
+
+.btn-save {
+  background: var(--azul);
+  color: white;
+  border-radius: 10px;
+}
+
+.btn-save:hover {
+  background: var(--naranja);
+}
+
+/* 🔝 HEADER */
+.header {
+  background: var(--azul);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+}
+
+.btn-add {
+  background: var(--naranja);
+  color: white;
+  border-radius: 10px;
+}
