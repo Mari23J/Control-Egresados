@@ -28,8 +28,7 @@ function Login() {
 
           <button
             className="btn btn-login w-100"
-            onClick={() => navigate("/dashboard")}
-          >
+            onClick={() => navigate("/agregar")}           >
             Iniciar Sesión
           </button>
 

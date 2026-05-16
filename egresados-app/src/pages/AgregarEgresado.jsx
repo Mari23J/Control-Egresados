@@ -1,6 +1,27 @@
+import { useNavigate } from "react-router-dom";
+
 function AgregarEgresado() {
+  const navigate = useNavigate();
   return (
     <div className="container mt-4 form-container">
+
+      <div className="d-flex justify-content-between mb-4">
+
+  <button
+    className="btn btn-secondary"
+    onClick={() => navigate("/")}
+  >
+    Cerrar sesión
+  </button>
+
+  <button
+    className="btn btn-primary"
+    onClick={() => navigate("/dashboard")}
+  >
+    Mostrar gráficas
+  </button>
+
+</div>
 
       <h4 style={{ color: "#0a1f44" }}>
         Registro de Egresado - ITSH
